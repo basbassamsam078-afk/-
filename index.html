@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>روابط مساعدات غزة | محمد الانقر</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;600;900&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
+
+body{
+background: linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#1c1c1c);
+background-size:400% 400%;
+animation:gradientBG 12s ease infinite;
+color:#fff;
+padding:30px 15px;
+}
+
+@keyframes gradientBG{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:25px;
+backdrop-filter:blur(15px);
+box-shadow:0 0 40px rgba(0,0,0,0.5);
+animation:fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(40px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+h1{text-align:center;font-weight:900;margin-bottom:15px}
+.intro{text-align:center;line-height:1.9;margin-bottom:25px}
+.owner{text-align:center;margin-bottom:30px}
+
+.owner img{
+width:160px;height:160px;border-radius:50%;
+border:5px solid #00ffd5;margin-top:15px;
+object-fit:cover;transition:0.4s;
+}
+.owner img:hover{transform:scale(1.08) rotate(3deg)}
+
+.search-box{margin:20px 0;text-align:center}
+.search-box input{
+width:100%;padding:14px;border:none;
+border-radius:30px;outline:none;font-size:15px;
+}
+
+.stats{text-align:center;margin-bottom:20px}
+
+.links{display:flex;flex-direction:column;gap:18px}
+
+.link-card{
+background:rgba(255,255,255,0.08);
+padding:18px;border-radius:18px;
+transition:0.4s;opacity:0;
+animation:slideUp 0.6s ease forwards;
+}
+
+@keyframes slideUp{to{opacity:1;transform:translateY(0)}}
+
+.link-card:hover{
+background:rgba(255,255,255,0.2);
+transform:translateY(-6px);
+}
+
+.link-card h3{margin-bottom:10px;font-size:17px}
+
+.buttons{display:flex;gap:10px;flex-wrap:wrap}
+
+.buttons a,.buttons button{
+flex:1;padding:10px;border:none;
+border-radius:25px;cursor:pointer;
+font-size:14px;text-align:center;
+text-decoration:none;transition:0.3s;
+}
+
+.open-btn{background:#00ffd5;color:#000}
+.copy-btn{background:#fff;color:#000}
+.share-btn{background:#25D366;color:#fff}
+
+footer{margin-top:40px;text-align:center;line-height:2;font-weight:600}
+
+#topBtn{
+position:fixed;bottom:25px;left:25px;
+background:#00ffd5;color:#000;border:none;
+padding:12px 16px;border-radius:50%;
+cursor:pointer;display:none;font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>تجميعة روابط المساعدات الخاصة بأهالي قطاع غزة المكلومين</h1>
+
+<div class="intro">
+نسأل الله أن يخفف عن أهلنا في غزة وأن يعوضهم خيراً.  
+هذا الموقع يجمع أهم روابط التسجيل للمساعدات الإنسانية لتسهيل الوصول إليها بسرعة وسلاسة.
+</div>
+
+<div class="owner">
+<b>إعداد وتصميم:</b> محمد الانقر _ المغني
+<br>من سكان حي الشجاعية – غزة
+<br>
+<img src="dazdaz22.jpg" alt="">
+</div>
+
+<div class="stats">
+عدد زيارات الموقع: <span id="visits"></span>
+</div>
+
+<div class="search-box">
+<input type="text" id="search" placeholder="🔎 ابحث عن جهة أو برنامج...">
+</div>
+
+<div class="links" id="linksContainer"></div>
+
+<footer>
+اللهم احفظ أهل غزة، وانصرهم، واجبر كسرهم، واشف جرحاهم، وارحم شهداءهم،  
+واكتب لهم الفرج القريب والنصر المبين 🤲  
+<br><br>
+✍️ محمد الانقر
+</footer>
+
+</div>
+
+<button id="topBtn" onclick="scrollToTop()">↑</button>
+
+<script>
+
+const links = [
+
+{title:"رابط التجنيد للجنة ادارة غزة (الشرطة)👇",url:"https://police.ncag.ps/apply?fbclid=Iwb21leAQFuZVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR7Qi_5pSLw7eEcb6rfv4Ut5OLJRToxvz2mfQ8AP0QSmfzJzxFbka0HEeVqknQ_aem_Vb9lATLmJ7CTgBQzi_wuWw"},
+{title:"الفارس الشهم 3",url:"https://aid.alfaresalshahm.com/sso/login"},
+{title:"مساعدات نقدية لليونيسف 1250لاشيكل",url:"https://l.facebook.com/l.php?u=https%3A%2F%2Fdonate.mosd.gov.ps%2Fwar-form%3Ffbclid%3DIwZXh0bgNhZW0CMTAAYnJpZBEyc2h0RktsRFZIcU1RVHplanNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR5GBEpa7TCxTJbQfpX93c77T-VLWOWUTjOMv4LoNyhulZugjb6ZWvEhaNc6DQ_aem_y79IngWvg8PUaZ1oZFs7cA&h=AT5rYKLJsr49u1JWJVWoaYpAeOtHT5zfIbnhKcITiz74hYr6eYIYFVc6LhDAEGAyhwhDIXIywUEeGs7m4LsUdCIzGUKQ18Kjow52I9_5RBYA3_pFtO4RSuwyiMtyz54OlhiuaAlsRRmWLA2-&__tn__=-UK-R&c[0]=AT4f8A9z6dc6V1mUh8qcNXC2U1j0iEzVhavyq6UHy5McaiPSZluMWthlMcK8Q563ib3WFSkvgHWUh8wYFfecHUawicUuGkdVmVgRhUW6G7Sry6TxXdzBXsG1kZngYGR9QlSbk9hGlufLKKg3EXi8Tw"},
+{title:"جمعية السنابل للأسر الفقيرة والمتعففة",url:"https://aid.alsanabel.org/public/registration/new"},
+{title:"الهيئة الفلسطينية البيئية للتنمية والتطوير",url:"https://ee.kobotoolbox.org/x/ptPJW2CO"},
+{title:"مؤسسة التغريد للثقافة والتنمية",url:"https://aid.altagreedpal.com/public/index.php/registration"},
+{title:"جمعية قطوف الخير",url:"https://aid.kotof.org/public/index.php/registration"},
+{title:"جمعية الجليل للتنمية والتطوير",url:"https://docs.google.com/forms/u/0/d/e/1FAIpQLSfqVQbv2bsHgLY0vagBAZ-ptNQpWYPe20NInyLH5C6wUJ5ViQ/formResponse"},
+{title:"برنامج الغداء العالمي",url:"https://pal.beneficiaryregistration.cbt.wfp.org/form/login"},
+{title:"التسجيل لل1000 شيكل إنقاذ الطفل الدولية",url:"https://kobo-ee.savethechildren.net/x/dyHja8Gf"},
+{title:"التسجيل في جمعية رؤية الشبابية",url:"https://new.yvs.ps/public/index.php/registration"},
+{title:"تحديث بيانات وزارة التنمية",url:"https://services.citizen.egaza.ps/login"},
+{title:"تحديث وتعديل بيانات وكالة الأونروا للنازحين",url:"https://gazaaid.unrwa.org/Login/Index?ReturnUrl=%2f"},
+{title:"التسجيل تحديث بيانات الغاز",url:"https://e-gaza.com/login"},
+{title:"منظومة الطفولة الوطنية (0-5 سنوات)",url:"https://inquiry.egaza.ps/kids/"},
+{title:"التسجيل لدى جمعية المستقبل للتنمية",url:"https://aid.fade-ps.org/public/registration"},
+{title:"التسجيل لدى جمعية الفجر الشبابي",url:"https://reg.fajeryouth.org/create"},
+{title:"الصداقة التركية الفلسطينية",url:"https://docs.google.com/forms/d/e/1FAIpQLSfDaTG5eqYxbub32xDmxSDQ8UgzkCDvNDlj27-tOwSDlIQR7w/viewform"},
+{title:"أضرار",url:"https://eportal.gov.ps/allServices/"},
+{title:"التسجيل لحليب الأطفال",url:"https://docs.google.com/forms/d/e/1FAIpQLSfEuCm6BkQca2A6dQFQL5E6_1B22nyMoWi12qx2qIJVR_sL-g/viewform?pli=1"},
+{title:"جمعية قطوف الخير لتسجيل الأيتام",url:"https://kotof.org/ar/orphans_form"},
+{title:"برنامج تكافل مؤسسة الوطن للأيتام",url:"https://ee.kobotoolbox.org/single/jAGbauPt"},
+{title:"تسجيل جرحى وتحديث البيانات",url:"https://forms.sehatty.ps/public/register_injuried"},
+{title:"أيتام تسجيل هيومن أبل",url:"https://docs.google.com/forms/d/e/1FAIpQLSfsRKlJfO7mVsfU2_ANrBrhjDRli-Nj7AxQgR3sl3mJH-1xfw/closedform"},
+{title:"مؤسسة التعاون برنامج رعاية الأيتام",url:"https://orphans.taawon.org/"},
+{title:"التسجيل في جمعية أمة للأيتام",url:"https://docs.google.com/forms/d/1PCPAdlNHG9aALcfllhj5n9tdARWqvH8AdtwKY2YVRvw/viewform"},
+{title:"جمعية التراث السعودي للمساعدات العينية (التسجيل متوقف)",url:"https://portal.ksach.org/"},
+{title:"تسجيل الأيتام جمعية ساعد",url:"https://forms.saiid.org/orphan-form"}
+
+];
+
+const container=document.getElementById("linksContainer");
+
+function displayLinks(data){
+container.innerHTML="";
+data.forEach((link,i)=>{
+container.innerHTML+=`
+<div class="link-card" style="animation-delay:${i*0.05}s">
+<h3>${link.title}</h3>
+<div class="buttons">
+<a href="${link.url}" target="_blank" class="open-btn">فتح الرابط</a>
+<button class="copy-btn" onclick="copyLink('${link.url}')">نسخ الرابط</button>
+<a href="https://wa.me/?text=${encodeURIComponent(link.url)}" target="_blank" class="share-btn">مشاركة واتساب</a>
+</div>
+</div>`;
+});
+}
+
+displayLinks(links);
+
+document.getElementById("search").addEventListener("keyup",function(){
+const value=this.value.toLowerCase();
+displayLinks(links.filter(l=>l.title.toLowerCase().includes(value)));
+});
+
+function copyLink(url){
+navigator.clipboard.writeText(url);
+alert("تم نسخ الرابط ✅");
+}
+
+let visitCount=localStorage.getItem("visits")||0;
+visitCount++;
+localStorage.setItem("visits",visitCount);
+document.getElementById("visits").innerText=visitCount;
+
+window.onscroll=function(){
+document.getElementById("topBtn").style.display=window.scrollY>300?"block":"none";
+};
+
+function scrollToTop(){
+window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
